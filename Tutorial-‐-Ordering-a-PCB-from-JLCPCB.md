@@ -1,5 +1,5 @@
 ## Introduction
-You can use [JLCPCB](https://jlcpcb.com) to order your PCB's for very low prices. This tutorial shows you how it is done.
+You can use [JLCPCB](https://jlcpcb.com) to order your PCB. Go to https://jlcpcb.com to order your PCB's for only 2 USD plus shipment.This tutorial shows you how it is done.
 
 Watch this video to see how I made and ordered my PCB's, soldered and tested them:
 
@@ -23,9 +23,10 @@ After uploading the PCB, don't forget to set  the required options. For my board
 ![tutorials-JLCPCB_EasyEDA_11](https://github.com/maxint-rd/arduino-modules/blob/master/tutorials/JLCPCB_EasyEDA_11.png)
 
 ## Step 4 - Add to cart and pay
-After paying the items in your shopping cart, the board is reviewed. When the audit fails you can correct it and if needed e-mail support for help. 
+After uploading the Gerber file and setting the required options, you can add the PCB to your shopping cart. If wanted you can add more items to the cart to combine the shipping costs. When ready you can select your shipment option and pay for your order.  After payment the order is complete and your order will be reviewed before it goes into production. 
 
 ![tutorials-JLCPCB_EasyEDA_10](https://github.com/maxint-rd/arduino-modules/blob/master/tutorials/JLCPCB_EasyEDA_10.png)
 
+When the audit fails you can correct it and if needed e-mail support for help. 
 When the design goes into production, you can monitor the progress. Usually the board is ready for shipment within two days. If you choose a more expensive shipment option, the delivery is faster.
 
