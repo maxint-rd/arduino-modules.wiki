@@ -1,5 +1,10 @@
 ## Introduction
-You can use [JLCPCB](https://jlcpcb.com) to order your PCB. Go to https://jlcpcb.com to order your PCB's for only 2 USD plus shipment.This tutorial shows you how it is done.
+You can use [JLCPCB](https://jlcpcb.com) to order your PCB. Go to https://jlcpcb.com to order your PCB's for only 2 USD plus shipment. This tutorial shows you how it is done.
+
+- [Step 1 - Design or download a PCB layout](#step-1---design-or-download-a-pcb-layout)
+- [Step 2 - Upload to JLCPCB](#step-2---upload-to-jlcpcb)
+- [Step 3 - Set required options](#step-3---set-required-options)
+- [Step 4 - Save to cart and pay](#step-4---add-to-cart-and-pay)
 
 Watch this video to see how I made and ordered my PCB's, soldered and tested them:
 
@@ -13,16 +18,16 @@ To make a PCB, you first need to have a PCB layout, usually in the form of so ca
 ![tutorials-JLCPCB_EasyEDA_8](https://github.com/maxint-rd/arduino-modules/blob/master/tutorials/JLCPCB_EasyEDA_8.png)
 
 ## Step 2 - Upload to JLCPCB
-To have the PCB produced by JLCPCB, you only need to upload the gerber file
+To have the PCB produced by JLCPCB, you only need to upload the gerber file.
 
 ![tutorials-JLCPCB_EasyEDA_9](https://github.com/maxint-rd/arduino-modules/blob/master/tutorials/JLCPCB_EasyEDA_9.png)
 
-## Step 3 - Set options
+## Step 3 - Set required options
 After uploading the PCB, don't forget to set  the required options. For my boards I used the option panelize by JLCPCB and entered the number of PCBs per sheet. 
 
 ![tutorials-JLCPCB_EasyEDA_11](https://github.com/maxint-rd/arduino-modules/blob/master/tutorials/JLCPCB_EasyEDA_11.png)
 
-## Step 4 - Add to cart and pay
+## Step 4 - Save to cart and pay
 After uploading the Gerber file and setting the required options, you can add the PCB to your shopping cart. If wanted you can add more items to the cart to combine the shipping costs. When ready you can select your shipment option and pay for your order.  After payment the order is complete and your order will be reviewed before it goes into production. 
 
 ![tutorials-JLCPCB_EasyEDA_10](https://github.com/maxint-rd/arduino-modules/blob/master/tutorials/JLCPCB_EasyEDA_10.png)
