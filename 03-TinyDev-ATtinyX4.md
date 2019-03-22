@@ -13,6 +13,6 @@ Watch this video to see how the module was made and tested:
 
 To program the ATtiny, I prefer to use the USBASP programmer (the version with a JP3 jumper for slow programming). The ISP connector on the board makes it easy to connect the programmer.
 
-[![03_TinyDev_ATtinyX4](https://github.com/maxint-rd/arduino-modules/blob/master/03_TinyDev_ATtinyX4/TinyDevX4pic1_tn.jpg)]((https://github.com/maxint-rd/arduino-modules/blob/master/03_TinyDev_ATtinyX4/TinyDevX4pic1.jpg))
+![03_TinyDev_ATtinyX4](https://github.com/maxint-rd/arduino-modules/blob/master/03_TinyDev_ATtinyX4/TinyDevX4pic1.jpg)
 
 To program the ATtiny using the Arduino IDE you can use the [ATTinyCore by Spence Konde (aka Dr. Azzy)](https://github.com/SpenceKonde/ATTinyCore). It supports many ATtiny processors (1634, x313, x4, x41, x5, x61, x7, x8 and 828) for the Arduino IDE versions 1.6.5 and later (1.8.x recommended).
