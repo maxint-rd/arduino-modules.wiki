@@ -4,12 +4,12 @@ For module specific information use the Wiki pages menu on the right.
 Electronic modules made for Arduino.
 
 ## Introduction
-Here you can find the public modules I made for my Arduino projects. You can re-use the schematics and PBC-layouts freely and use services such as EasyEDA and [JLCPCB to order your own modules](https://github.com/maxint-rd/arduino-modules/wiki/Tutorial-Ordering-a-PCB-from-JLCPCB).
+Here you can find the public modules I made for my Arduino projects. You can re-use the schematics and PBC-layouts freely and use services such as EasyEDA and [[JLCPCB to order your own modules|Tutorial-Ordering-a-PCB-from-JLCPCB]].
 
 - [[03. TinyDev development board for ATtiny44A/84/841|03-TinyDev-ATtinyX4]]
-- [05. TinyDev development board for ATtiny13A/45/85](#05-tinydev-development-board-for-attiny13a4585)
-- [07. TM1637 6x5 LED matrix](#07-tm1637-6x5-led-matrix)
-- [08. 3x1 buttons for TM16xx modules](#08-3x1-buttons-for-tm16xx-modules)
+- [[05. TinyDev development board for ATtiny13A/45/85|05-TinyDev-ATtinyX5]]
+- [[07. TM1637 6x5 LED matrix](#07-tm1637-6x5-led-matrix|07-TM1637-6x5-LED-matrix]]
+- [[08. 3x1 buttons for TM16xx modules|08-3x1-buttons-for-TM16xx]]
 
 ## Development modules
 
