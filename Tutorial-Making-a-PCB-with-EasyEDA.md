@@ -24,13 +24,13 @@ Then you enter the name of the project and a description and hit the Save button
 
 ## Step 2 - Place and connect your components
 
-You start your schematic by placing components. You can use the Libraries (1) icon in the left to search for your component (2), select the found item (3) and use the Place button to place the component on the board (4):
+You start your schematic by placing components. You can use the Libraries icon (1) in the left panel and enter a keyword (2) to search for your component. Then you select the found item (3) and use the Place button (4) to place the component on the sheet:
 
 ![tutorials-JLCPCB_EasyEDA_2](https://github.com/maxint-rd/arduino-modules/blob/master/tutorials/JLCPCB_EasyEDA_2.png)
 
 > TIP: use the scroll wheel to zoom in/out and press the wheel to change the viewing position.
 
-Using the EELib icon in the left menu you can find most commonly used components (1) and place them (2). Then you can use the Wire tool (3) to connect the components (4) to complete your schematic:
+Using the EELib icon in the left panel you can find most commonly used components (1) and place them (2). Then you can use the Wire tool (3) to connect the components (4) to complete your schematic:
 
 ![tutorials-JLCPCB_EasyEDA_3](https://github.com/maxint-rd/arduino-modules/blob/master/tutorials/JLCPCB_EasyEDA_3.png)
 
@@ -40,7 +40,7 @@ You can use the Convert to PCB menu to convert your schematic into a PCB layout:
 
 ![tutorials-JLCPCB_EasyEDA_4](https://github.com/maxint-rd/arduino-modules/blob/master/tutorials/JLCPCB_EasyEDA_4.png)
 
-Using the Wire tool you then draw the traces, guided by the thin rat-lines:
+Using the Track tool (in the PCB Tools panel) you then draw the traces, guided by the thin rat-lines:
 
 ![tutorials-JLCPCB_EasyEDA_5](https://github.com/maxint-rd/arduino-modules/blob/master/tutorials/JLCPCB_EasyEDA_5.png)
 
