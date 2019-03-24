@@ -11,7 +11,7 @@ Watch this video to see how I made and ordered my PCB's, soldered and tested the
 [![Made: JLCPCB TinyDev TM1637 modular LED matrix clock with ATtiny85](https://github.com/maxint-rd/arduino-modules/blob/master/video/020%20Made%20-%20JLCPCB%20TinyDev%20TM1637%20modular%20LED%20matrix%20clock%20with%20ATtiny85.jpg)](https://youtu.be/FfmRCfF5qQI)
 
 ## Step 1 - Design or download a PCB layout
-To make a PCB, you first need to have a PCB layout, usually in the form of so called Gerber files. You can download many PCB designs from the Internet or design one yourself. You can find Gerber files of the PCB's that I designed [here on GitHub](https://github.com/maxint-rd/arduino-modules) or via [my EasyEDA page](https://easyeda.com/Maxint). You can also design your own PCB's using editors such as Eagle, KiCAD or [EasyEDA](https://easyeda.com) and use the export function to create the Gerber files.
+To make a PCB, you first need to have a PCB layout, usually in the form of so called Gerber files. You can download many PCB designs from the Internet or design one yourself. You can find Gerber files of the PCB's that I designed [here on GitHub](https://github.com/maxint-rd/arduino-modules) or via [my EasyEDA page](https://easyeda.com/Maxint). You can also design your own PCB's using editors such as Eagle, KiCAD or EasyEDA and use the export function to create the Gerber files. Read more about EasyEDA in [[this tutorial|Tutorial-Making-a-PCB-with-EasyEDA]].
 
 ![tutorials-JLCPCB_EasyEDA_7](https://github.com/maxint-rd/arduino-modules/blob/master/tutorials/JLCPCB_EasyEDA_7.png)
 
