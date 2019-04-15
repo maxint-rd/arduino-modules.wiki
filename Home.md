@@ -6,6 +6,12 @@ Electronic modules made for Arduino.
 ## Introduction
 Here you can find the public modules I made for my Arduino projects. You can re-use the schematics and PBC-layouts freely and use services such as [[EasyEDA to make a PCB|Tutorial-Making-a-PCB-with-EasyEDA]] and [[JLCPCB to order your own modules|Tutorial-Ordering-a-PCB-from-JLCPCB]].
 
+Modules types:
+- [Development modules](#development-modules)
+- [Display modules](#display-modules)
+- [Input modules](#input-modules)
+
+Modules by board number:
 - [[01. TM1640 mini matrix 8x16|01-TM1640-mini-matrix-8x16]]
 - [[03. TinyDev development board for ATtiny44A/84/841|03-TinyDev-ATtinyX4]]
 - [[05. TinyDev development board for ATtiny13A/45/85|05-TinyDev-ATtinyX5]]
