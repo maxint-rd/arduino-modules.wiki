@@ -6,9 +6,10 @@ Electronic modules made for Arduino.
 ## Introduction
 Here you can find the public modules I made for my Arduino projects. You can re-use the schematics and PBC-layouts freely and use services such as [[EasyEDA to make a PCB|Tutorial-Making-a-PCB-with-EasyEDA]] and [[JLCPCB to order your own modules|Tutorial-Ordering-a-PCB-from-JLCPCB]].
 
+- [[01. TM1640 mini matrix 8x16|01-TM1640-mini-matrix-8x16]]
 - [[03. TinyDev development board for ATtiny44A/84/841|03-TinyDev-ATtinyX4]]
 - [[05. TinyDev development board for ATtiny13A/45/85|05-TinyDev-ATtinyX5]]
-- [[07. TM1637 6x5 LED matrix](#07-tm1637-6x5-led-matrix|07-TM1637-6x5-LED-matrix]]
+- [[07. TM1637 6x5 LED matrix|07-TM1637-6x5-LED-matrix]]
 - [[08. 3x1 buttons for TM16xx modules|08-3x1-buttons-for-TM16xx]]
 
 ## Development modules
@@ -30,6 +31,13 @@ Narrow form factor development board for ATtiny85, ATtiny45 and ATtiny13A. Minim
 - More info: see [Wiki page](https://github.com/maxint-rd/arduino-modules/wiki/05-TinyDev-ATtinyX5)
 
 ## Display modules
+
+### 01. TM1640 mini matrix 8x16
+TM1640 mini LED matrix module for dual 788BS common cathode 8x8 2mm LED display.
+
+[![image](https://github.com/maxint-rd/arduino-modules/blob/master/01_TM1640_mini_matrix_8x16/01_TM1640_788BS_tn.jpg)](https://github.com/maxint-rd/arduino-modules/wiki/01-TM1640-mini-matrix-8x16)
+
+- More info: see [Wiki page](https://github.com/maxint-rd/arduino-modules/wiki/01-TM1640-mini-matrix-8x16)
 
 ### 07. TM1637 6x5 LED matrix
 TM16376x5 LED matrix with 3 key pushbutton interface.
