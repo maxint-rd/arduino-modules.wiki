@@ -22,7 +22,8 @@ Modules by board number:
 ## Development modules
 
 ### 03. TinyDev development board for ATtiny44A/84/841
-Small development board for using an ATtiny44A or similar 14-pin ATtiny in SMD package on a breadboard. Minimal hardware design featuring only MCU, breadboard friendly headers with extra power lines, ISP header for serial programming and reset button. Uses bare chip and limited extra components. Also usable for ATtiny84, ATtiny441 and ATtiny841. [[More info...|03-TinyDev-ATtinyX4]]
+Small development board for using an ATtiny44A or similar 14-pin ATtiny in SMD package on a breadboard. Minimal hardware design featuring only MCU, breadboard friendly headers with extra power lines, ISP header for serial programming and reset button. Uses bare chip and limited extra components. Also usable for ATtiny84, ATtiny441 and ATtiny841. 
+[[More info...|03-TinyDev-ATtinyX4]]
 
 [![image](https://github.com/maxint-rd/arduino-modules/blob/master/03_TinyDev_ATtinyX4/render_tn.jpg)](https://github.com/maxint-rd/arduino-modules/wiki/03-TinyDev-ATtinyX4)
 
@@ -45,7 +46,7 @@ TM1640 3mm LED matrix module for dual 1088BS common cathode 8x8 3mm LED display.
 [![image](https://github.com/maxint-rd/arduino-modules/blob/master/02_TM1640_3mm_matrix_8x16/02_TM1640_1088BS_tn.jpg)](https://github.com/maxint-rd/arduino-modules/wiki/02-TM1640-3mm-matrix-8x16)
 
 ### 07. TM1637 6x5 LED matrix
-TM16376x5 LED matrix with 3 key pushbutton interface. [[More info...|7-TM1637-6x5-LED-matrix]]
+TM16376x5 LED matrix with 3 key pushbutton interface. [[More info...|07-TM1637-6x5-LED-matrix]]
 
 [![image](https://github.com/maxint-rd/arduino-modules/blob/master/07_TM1637_6x5_LED_matrix/render_tn.jpg)](https://github.com/maxint-rd/arduino-modules/wiki/07-TM1637-6x5-LED-matrix)
 
