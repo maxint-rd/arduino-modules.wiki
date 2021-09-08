@@ -18,7 +18,7 @@ Modules by board number:
 - [[05. TinyDev development board for ATtiny13A/45/85|05-TinyDev-ATtinyX5]]
 - [[07. TM1637 6x5 LED matrix|07-TM1637-6x5-LED-matrix]]
 - [[08. 3x1 buttons for TM16xx modules|08-3x1-buttons-for-TM16xx]]
-- [[09. TM1650 4x7 segment display|09_TM1650_4x7SEG_LED]]
+- [[09. TM1650 4x7 segment display|09-TM1650-4x7-segment-display]]
 
 
 ## Development modules
@@ -53,9 +53,9 @@ TM16376x5 LED matrix with 3 key pushbutton interface. [[More info...|07-TM1637-6
 [![image](https://github.com/maxint-rd/arduino-modules/blob/master/07_TM1637_6x5_LED_matrix/render_tn.jpg)](https://github.com/maxint-rd/arduino-modules/wiki/07-TM1637-6x5-LED-matrix)
 
 ### 09. TM1650 4x7 segment display
-TM1650 large 4-digit 7-segment display module for common cathode single 0.56" 7-segment 4-digit LED display. [[More info...|09_TM1650_4x7SEG_LED]]
+TM1650 large 4-digit 7-segment display module for common cathode single 0.56" 7-segment 4-digit LED display. [[More info...|09-TM1650-4x7-segment-display]]
 
-[![image](https://github.com/maxint-rd/arduino-modules/blob/master/09_TM1650_4x7SEG_LED/render_tn.jpg)](https://github.com/maxint-rd/arduino-modules/wiki/09_TM1650_4x7SEG_LED)
+[![image](https://github.com/maxint-rd/arduino-modules/blob/master/09_TM1650_4x7SEG_LED/render_tn.jpg)](https://github.com/maxint-rd/arduino-modules/wiki/09-TM1650-4x7-segment-display)
 
 
 ## Input modules
